@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="This modelling exercise starts with a nonlinear aircraft model and asks a local question: how do the forces and moments change when the aircraft moves slightly away from a reference flight condition?">
+  <title>Aircraft dynamics in MATLAB and Simulink | Ashwin Shibu Sebu</title>
+  <link rel="stylesheet" href="../assets/css/project-study.css">
+</head>
+<body class="case-page dynamics">
+  <main class="case-shell">
+    <nav class="case-nav" aria-label="Portfolio"><a href="../index.html#portfolio">← Portfolio</a><span>Ashwin Shibu Sebu</span></nav>
+    <header class="case-hero">
+      <p class="case-label">Flight mechanics · MATLAB and Simulink</p>
+      
+      <h1>Aircraft dynamics in MATLAB and Simulink</h1>
+      <p class="case-summary">This modelling exercise starts with a nonlinear aircraft model and asks a local question: how do the forces and moments change when the aircraft moves slightly away from a reference flight condition?</p>
+      
+    </header>
+    <dl class="case-metrics"><div><dt>model sample rate</dt><dd>250 Hz</dd></div><div><dt>reference wing area</dt><dd>21.55 m²</dd></div><div><dt>wingspan</dt><dd>10.48 m</dd></div></dl>
+    <section class="study-block"><h2>Define the reference aircraft</h2>
+<p>The parameter file specifies the geometry, masses and simulation time step. Its reference aircraft has a 2.05 m mean aerodynamic chord, an empty mass of 5,000 kg and a fuel-mass input of 2,500 kg. These are model inputs.</p>
+<figure class="report-figure"><img src="../assets/images/project-studies/simulink-aircraft.svg" alt="Original Simulink preview showing input blocks feeding the six-degree-of-freedom aircraft model and its outputs" loading="lazy"><figcaption>Model preview embedded in Aircraft_library_2025_26.slx.</figcaption></figure>
+</section><section class="study-block"><h2>Estimate local stability derivatives</h2>
+<p>The linearisation script samples the model on both sides of the reference condition. For forward speed it applies a perturbation of two per cent, then divides the change in axial force by the speed interval and reference mass.</p>
+<figure class="code-figure"><pre><code>du = 0.02*U0;
+Xu_b = (Fap_u_pos(1)-Fap_u_neg(1))/(2*du*mass0);</code></pre><figcaption>Forward-speed perturbation and axial derivative from linearization.m</figcaption></figure>
+</section><section class="study-block"><h2>Move into stability axes</h2>
+<p>The body2stab script transforms derivatives from body axes to stability axes at the reference angle of attack. It also accounts for inertia coupling between roll and yaw. Together the files document the steps from aircraft parameters to the quantities used for small-disturbance analysis.</p>
+</section>
+    <section class="study-block case-sources"><h2>Project materials</h2><ul><li><a href="https://filedn.eu/lqnifNDBKpHSqjjbtg3BGzk/Aircraft%20dynamics%20in%20MATLAB%20and%20Simulink/parameters.m">Aircraft parameters (.m)</a></li><li><a href="https://filedn.eu/lqnifNDBKpHSqjjbtg3BGzk/Aircraft%20dynamics%20in%20MATLAB%20and%20Simulink/linearization.m">Linearisation script (.m)</a></li><li><a href="https://filedn.eu/lqnifNDBKpHSqjjbtg3BGzk/Aircraft%20dynamics%20in%20MATLAB%20and%20Simulink/body2stab.m">Axis transformation (.m)</a></li><li><a href="https://filedn.eu/lqnifNDBKpHSqjjbtg3BGzk/Aircraft%20dynamics%20in%20MATLAB%20and%20Simulink/Aircraft_library_2025_26.slx">Simulink library (.slx)</a></li></ul></section>
+    <footer><a href="../index.html#portfolio">← All projects</a></footer>
+  </main>
+</body>
+</html>

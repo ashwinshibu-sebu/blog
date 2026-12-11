@@ -1,0 +1,79 @@
+:root {
+  color-scheme: dark;
+  --paper: #16191c;
+  --ink: #f2f0ec;
+  --muted: #c1c5c6;
+  --line: #394047;
+  --accent: #e8be80;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+.pose { --accent: #93c9dc; }
+.astero { --accent: #e6ba82; }
+.zapdos { --accent: #f1cf68; --paper: #132027; }
+.rings { --accent: #a4d8c0; --paper: #16201f; }
+.wings { --accent: #c6c2ea; }
+.dynamics { --accent: #a1c8ed; }
+.case-shell { width: min(100% - 2.5rem, 61rem); margin-inline: auto; }
+a { color: var(--accent); text-underline-offset: .24em; }
+a:hover { color: white; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.case-nav, footer { padding-block: 1.4rem; border-bottom: 1px solid var(--line); }
+.case-nav { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+.case-nav span, figcaption { color: var(--muted); font-size: .88rem; }
+.case-nav a, footer a { font-weight: 650; text-decoration: none; }
+.case-hero { padding-block: clamp(2.5rem, 7vw, 5rem) 2rem; }
+.case-label { color: var(--accent); font-weight: 650; letter-spacing: .075em; font-size: .78rem; text-transform: uppercase; margin: 0 0 1rem; }
+.case-status { display: inline-block; font-size: .83rem; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); padding: .3rem .75rem; border-radius: 2rem; margin-bottom: .85rem; }
+h1, h2 { margin: 0; letter-spacing: -.035em; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: clamp(2.4rem, 6vw, 5rem); line-height: 1.02; }
+.case-summary { color: var(--ink); max-width: 67ch; font-size: clamp(1.09rem, 2vw, 1.32rem); line-height: 1.58; margin-bottom: .45rem; }
+.contest-link { display: inline-block; background: var(--accent); color: #172027; padding: .8rem 1rem; border-radius: .4rem; margin-top: 1rem; text-decoration: none; font-weight: 700; }
+.contest-link:hover { background: white; color: #172027; }
+.case-metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.case-metrics div { padding: 1.3rem .65rem 1.3rem 0; display: flex; flex-direction: column-reverse; gap: .35rem; }
+.case-metrics dt { color: var(--muted); font-size: .86rem; }
+.case-metrics dd { margin: 0; font-size: clamp(1.05rem,3vw,2rem); color: var(--accent); font-weight: 650; letter-spacing: -.035em; }
+.study-block { padding-block: clamp(1.8rem,4vw,3rem); border-bottom: 1px solid var(--line); }
+.study-block h2 { font-size: clamp(1.45rem,3.8vw,2.1rem); }
+.study-block p, .study-block ol { color: var(--muted); font-size: 1.06rem; max-width: 70ch; line-height: 1.7; margin: .85rem 0 0; }
+.study-block ol { padding-left: 1.5rem; }
+.study-block li + li { margin-top: .6rem; }
+.study-block strong { color: var(--ink); }
+figure { margin: 1.35rem 0 0; }
+figure img { width: 100%; max-height: 36rem; object-fit: contain; background: #101413; display: block; border-radius: .4rem; }
+.team-photo { max-width: 42rem; }
+.report-figure img { background: white; }
+.rings .study-block .report-figure { max-width: 58rem; }
+.dynamics .report-figure { max-width: 35rem; }
+.specimen-hero { float: right; width: min(32%, 17rem); margin: 0 0 1.2rem 2rem; }
+.specimen-hero img { border-radius: .45rem; width: 100%; height: auto; }
+.rings .case-hero { display: flow-root; }
+.table-wrap { overflow-x: auto; margin-top: 1.3rem; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+caption { text-align: left; color: var(--muted); font-size: .88rem; padding-bottom: .65rem; }
+th, td { padding: .85rem .65rem; text-align: left; border-bottom: 1px solid var(--line); }
+thead th { font-size: .85rem; color: var(--accent); }
+@media (max-width: 650px) {
+  .specimen-hero { float: none; width: 100%; max-width: 20rem; margin: 0 0 1.2rem; }
+  .rings .case-hero { display: flex; flex-direction: column; }
+  .specimen-hero { order: 1; margin: 1.25rem 0 0; }
+}
+.team-photo img, .photo-pair img, .rings figure img { height: auto; }
+.rings figure:has(> img) { max-width: 32rem; }
+figcaption { line-height: 1.55; margin: .55rem 0 0; }
+.photo-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
+.photo-pair img { aspect-ratio: 4 / 3; object-fit: contain; }
+.document object { width: 100%; height: clamp(20rem,56vw,40rem); border: 0; display: block; background: #252a2c; border-radius: .4rem; }
+.document object p { padding: 1rem; }
+pre { margin-bottom: 0; background: #101519; border-left: 3px solid var(--accent); padding: 1.2rem; overflow-x: auto; font-size: clamp(.85rem,2vw,1.05rem); line-height: 1.6; }
+.case-sources ul { line-height: 1.55; padding-left: 1.2rem; }
+footer { border-bottom: none; margin-bottom: 1.3rem; }
+@media (max-width: 560px) {
+  .photo-pair { grid-template-columns: 1fr; gap: 0; }
+  .case-shell { width: calc(100% - 2rem); }
+  .case-nav { font-size: .9rem; }
+  .case-metrics { gap: .4rem; }
+  .case-metrics div { padding-right: 0; }
+}

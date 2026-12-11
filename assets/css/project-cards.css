@@ -1,0 +1,22 @@
+.work-link .study-tile {
+  width: 100%;
+  aspect-ratio: 1.94;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: .38em;
+  box-sizing: border-box;
+  padding: clamp(.45rem, 1.65vw, 1.05rem);
+  overflow: hidden;
+  background: var(--tile-bg, #212626);
+  color: var(--tile-ink, #d7ddcb);
+  border: 1px solid currentColor;
+  line-height: 1.05;
+}
+.study-tile small, .study-tile em { font: 500 clamp(.53rem, 1vw, .73rem)/1.2 Arial, sans-serif; }
+.study-tile small { text-transform: uppercase; letter-spacing: .06em; }
+.study-tile b { font-size: clamp(.85rem, 2vw, 1.6rem); font-weight: 650; letter-spacing: -.03em; }
+.tile-pose { --tile-bg: #1c2a32; --tile-ink: #afcfdf; }
+.work-link .diagram-cover { object-fit: contain; background-color: #fff; }
+.tile-wings { --tile-bg: #2a2934; --tile-ink: #c9c4df; }
