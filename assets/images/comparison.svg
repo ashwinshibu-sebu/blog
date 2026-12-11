@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img">
+<title>Electricity-to-wheels pathways for battery and hydrogen electric vehicles</title>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ffdb70"/></marker></defs>
+<style>text{font:600 16px system-ui;fill:#f4efe4;text-anchor:middle}.title{font-size:23px;fill:#ffdb70}.label{fill:#ffdb70}rect.node{fill:#29272b;stroke:#766544}path.flow{fill:none;stroke:#ffdb70;marker-end:url(#tip)}</style>
+<rect width="960" height="270" fill="#17181c"/><text x="480" y="39" class="title">Two routes from electricity to the wheels</text>
+<text x="81" y="99" class="label">Battery</text><text x="81" y="191" class="label">Hydrogen</text>
+<rect class="node" x="146" y="72" width="176" height="44" rx="8"/><text x="234" y="100">Electricity</text>
+<rect class="node" x="146" y="164" width="176" height="44" rx="8"/><text x="234" y="192">Electricity</text>
+<path class="flow" d="M325 94h32M325 186h32M525 186h25M738 186h29M738 94h29"/>
+<rect class="node" x="360" y="72" width="378" height="44" rx="8"/><text x="549" y="100">Charge and store in battery</text>
+<rect class="node" x="360" y="164" width="165" height="44" rx="8"/><text x="442" y="192">Electrolysis</text>
+<rect class="node" x="553" y="164" width="185" height="44" rx="8"/><text x="645" y="192">Condition and deliver</text>
+<rect class="node" x="770" y="72" width="169" height="44" rx="8"/><text x="854" y="100">Motor and wheels</text>
+<rect class="node" x="770" y="164" width="169" height="44" rx="8"/><text x="854" y="192">Fuel cell and drive</text>
+<text x="480" y="245">The steps show energy conversions and delivery. Widths do not show efficiency.</text></svg>

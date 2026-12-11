@@ -1,30 +1,6 @@
-# Ashwin Shibu Sebu — Engineering Portfolio
+# Engineering Insights — Ashwin Shibu Sebu
 
-Personal portfolio website showcasing my academic background, engineering projects, technical skills, and professional development.
+Open this folder in VS Code. With the Live Server extension installed, right-click `index.html` and select **Open with Live Server**. You can also open `index.html` directly in a browser.
 
-## About Me
+There is no build step. Both essays, the shared styles and script, the cover illustrations and the engineering diagrams are included locally. External links require internet access. Relative paths also support hosting under a subdirectory such as `/blog/`.
 
-I'm an MSc Aerospace Engineering student at the University of Bologna, Italy, with a BSc in Engineering Sciences from the University of Rome Tor Vergata.
-
-My interests include aerospace systems, mechanical design, engineering simulation, programming, and the application of machine learning to engineering problems.
-
-## Portfolio Website
-
-**[Visit My Portfolio](https://ashwinshibu-sebu.github.io/)**
-
-The website includes:
-- Academic background and technical skills
-- Engineering projects and practical experience
-- Resume and professional information
-- Contact details
-
-## Built With
-
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
-
-## Status
-
-This portfolio is actively being updated as I develop new technical skills and complete additional engineering projects.
